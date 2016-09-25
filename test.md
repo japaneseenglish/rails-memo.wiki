@@ -9,7 +9,6 @@ aaa
 -Chrome shortcut
 
 >https://bita.jp/dml/mac_shortcut_matome
-
 ⌘ command+X切り取り
 
 ⌘ command+Vペースト
