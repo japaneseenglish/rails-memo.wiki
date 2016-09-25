@@ -6,6 +6,15 @@ aaa
 2．10秒早送り： 「L」  
 3．10秒巻き戻し：「J」  
 
+-Chrome shortcut
+
+>https://bita.jp/dml/mac_shortcut_matome
+⌘ command+X切り取り
+⌘ command+Vペースト
+⌘ command+A全部選択
+⌘ command+Zやりなおし
+⌘ command+S保存
+⌘ command+shift+S別名で保存
 9/24
 チュートリアルを読んでる際にわからないIT用語が複数出てきたためその検索をしました。
 MVCの理解の復習。
