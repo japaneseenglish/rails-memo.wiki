@@ -9,17 +9,17 @@ aaa
 -Chrome shortcut
 
 >https://bita.jp/dml/mac_shortcut_matome
-⌘ command+X切り取り
+* ⌘ command+X切り取り
 
-⌘ command+Vペースト
+* ⌘ command+Vペースト
 
-⌘ command+A全部選択
+* ⌘ command+A全部選択
 
-⌘ command+Zやりなおし
+* ⌘ command+Zやりなおし
 
-⌘ command+S保存
+* ⌘ command+S保存
 
-⌘ command+shift+S別名で保存
+* ⌘ command+shift+S別名で保存
 9/24
 チュートリアルを読んでる際にわからないIT用語が複数出てきたためその検索をしました。
 MVCの理解の復習。
