@@ -6,7 +6,7 @@ aaa
 2．10秒早送り： 「L」  
 3．10秒巻き戻し：「J」  
 
--Chrome shortcut
+- Chrome shortcut
 
 >https://bita.jp/dml/mac_shortcut_matome
 * ⌘ command+X切り取り
