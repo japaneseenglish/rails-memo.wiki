@@ -16,3 +16,8 @@ $ rails s
 ```
 $ ruby irb
 ```
+
+＃postgres 起動
+```
+$ service postgresql start
+```
