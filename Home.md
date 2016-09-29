@@ -20,3 +20,5 @@ $ ruby irb
 ```
 $ service postgresql start
 ```
+th テーブルの項目
+td テーブルのデータが入ってくる（データ。。入力したもの）
