@@ -16,5 +16,5 @@ aaa
 * ⌘ command+S保存
 * ⌘ command+shift+S別名で保存
 
--git grep ~
-*"~"を検索することができる。但し、これはLinuxコマンドなのでrailsでは実行できない。
+-　git grep ~
+*　"~"を検索することができる。但し、これはLinuxコマンドなのでrailsでは実行できない。
