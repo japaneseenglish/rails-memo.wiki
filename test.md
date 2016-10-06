@@ -38,3 +38,7 @@ newメソッドはクラスメソッドを呼び出す時に使用する。
 
 API(Application Programming Interface) ＝　ソフトウェアの機能を共有すること
 > http://www.sejuku.net/blog/7087
+
+- Git
+
+repository <(commit)< index <(register)<work tree= directory(which i'm working)
