@@ -42,3 +42,8 @@ API(Application Programming Interface) ＝　ソフトウェアの機能を共�
 - Git
 
 repository <(commit)< index <(register)<work tree= directory(which i'm working)
+
+command
+
+> $ git add .
+  $ git commit -m "initial commit"
