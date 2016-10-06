@@ -46,4 +46,11 @@ repository <(commit)< index <(register)<work tree= directory(which i'm working)
 command
 
 > $ git add .
-  $ git commit -m "initial commit"
+ 
+> $ git commit -m "initial commit"
+
+> $ git remote add origin git@github.com:nigohiroki/project_name.git
+
+> $ git pull origin master
+
+> $ git push origin master
