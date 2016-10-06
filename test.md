@@ -31,8 +31,9 @@ aaa
 class Car
 ``
 ``
-@name = name   ...@はインスタンス変数を生成するときに使う
+@name = name  ...@はインスタンス変数を生成するときに使う
 
-``
 newメソッドはクラスメソッドを呼び出す時に使用する。
-``
+
+API(Application Programming Interface) ＝　ソフトウェアの機能を共有すること
+> http://www.sejuku.net/blog/7087
